@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Museum | Visitor Experience & Engagement Analytics</title>
+<style>
+:root{--navy:#17115c;--purple:#5a27a8;--cyan:#17b7d2;--pink:#ef3f72;--gold:#f2b52b;--teal:#22c9b7;--bg:#f6f7fb;--text:#20213a}
+*{box-sizing:border-box} body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text)}
+header{background:linear-gradient(135deg,#17115c,#38217f);color:#fff;padding:34px 6%;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.brand{display:flex;align-items:center;gap:18px}.logo{width:72px;height:72px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;font-size:38px;box-shadow:0 6px 18px #0004}
+h1{margin:0;font-size:34px}.subtitle{margin:7px 0 0;color:#e8e6ff;font-size:16px}
+nav{display:flex;gap:10px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;padding:10px 15px;border:1px solid #ffffff44;border-radius:22px}nav a:hover{background:#ffffff18}
+.hero{padding:50px 6%;background:linear-gradient(120deg,#fff,#eef5ff);display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
+.hero h2{font-size:46px;line-height:1.05;margin:0 0 15px;color:var(--navy)}.hero p{font-size:18px;line-height:1.7;color:#50526c}
+.question{background:#fff;border-left:6px solid var(--cyan);padding:18px 22px;border-radius:12px;box-shadow:0 8px 25px #1c1a4810;font-weight:700}
+.museum-card{background:linear-gradient(145deg,#1b155f,#7a4bb7);color:#fff;border-radius:28px;padding:40px;text-align:center;min-height:260px;display:grid;place-items:center;box-shadow:0 20px 40px #2b1d6840}.museum-icon{font-size:100px}
+section{padding:48px 6%}.section-title{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}.section-title h2{margin:0;color:var(--navy);font-size:30px}.section-title p{margin:0;color:#686a80}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}.kpi{background:#fff;padding:22px;border-radius:15px;border-top:5px solid var(--purple);box-shadow:0 7px 22px #2221}.kpi:nth-child(2){border-color:var(--cyan)}.kpi:nth-child(3){border-color:var(--pink)}.kpi:nth-child(4){border-color:var(--gold)}.kpi:nth-child(5){border-color:var(--teal)}.value{font-size:31px;font-weight:800}.label{color:#686a80;margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.card{background:#fff;border-radius:16px;padding:24px;box-shadow:0 7px 22px #2221}.card h3{margin-top:0;color:var(--navy)}
+.bar{margin:15px 0}.bar-head{display:flex;justify-content:space-between;font-weight:600}.track{height:13px;background:#e8e9f2;border-radius:10px;overflow:hidden;margin-top:7px}.fill{height:100%;border-radius:10px;background:var(--purple)}
+.pills{display:flex;flex-wrap:wrap;gap:10px}.pill{padding:10px 14px;background:#f0effb;border-radius:22px}.pill.cyan{background:#e7faff}.pill.pink{background:#ffedf3}.pill.gold{background:#fff6d9}
+.drill{display:grid;grid-template-columns:.8fr 1.4fr .8fr;gap:20px}.profile,.experience,.satisfaction{background:#fff;border-radius:16px;padding:22px;box-shadow:0 7px 22px #2221}.profile h3,.experience h3,.satisfaction h3{color:var(--navy)}
+.info{display:flex;justify-content:space-between;border-bottom:1px solid #eee;padding:12px 0}.score{font-size:42px;font-weight:800;color:var(--teal)}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px;border-bottom:1px solid #eee;font-size:14px}th{color:var(--navy)}
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.person{background:#fff;padding:22px;border-radius:16px;box-shadow:0 7px 22px #2221}.person strong{display:block;color:var(--navy);font-size:18px;margin-bottom:7px}.person span{color:#666}
+footer{background:#17115c;color:#fff;padding:35px 6%;text-align:center}.live{display:inline-block;margin-top:12px;padding:12px 20px;background:#fff;color:var(--navy);border-radius:25px;text-decoration:none;font-weight:700}
+@media(max-width:900px){.hero,.grid,.drill{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}.team{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.kpis,.team{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}.hero h2{font-size:34px}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><div class="logo">🏛️</div><div><h1>SMART MUSEUM</h1><div class="subtitle">Visitor Experience & Engagement Analytics</div></div></div>
+<nav><a href="#experience">Visitor Experience</a><a href="#engagement">Exhibit Engagement</a><a href="#drillthrough">Visitor Drillthrough</a><a href="#team">Team</a></nav>
+</header>
+
+<div class="hero">
+<div><h2>Smart Museum Visitor Analytics</h2>
+<p>A student project to analyze museum visitor behavior, exhibit engagement and satisfaction using Power BI.</p>
+<div class="question">Project Question: “What makes visitors engage with exhibits?”</div></div>
+<div class="museum-card"><div><div class="museum-icon">🏛️</div><b>DATA → INSIGHTS → BETTER VISITOR EXPERIENCE</b></div></div>
+</div>
+
+<section id="experience">
+<div class="section-title"><div><h2>Page 1 — Visitor Experience</h2><p>Overall view of visitor behavior and satisfaction</p></div></div>
+<div class="kpis">
+<div class="kpi"><div class="value">500</div><div class="label">Total Visitors</div></div>
+<div class="kpi"><div class="value">11.85</div><div class="label">Average Engagement</div></div>
+<div class="kpi"><div class="value">7.53</div><div class="label">Average Interaction Rate</div></div>
+<div class="kpi"><div class="value">5.43</div><div class="label">Average Satisfaction</div></div>
+<div class="kpi"><div class="value">0.25</div><div class="label">Repeat Visitor %</div></div>
+</div>
+<div class="grid" style="margin-top:22px">
+<div class="card"><h3>Visitors by Age Group</h3>
+<div class="bar"><div class="bar-head"><span>41–60</span><span>225</span></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+<div class="bar"><div class="bar-head"><span>26–40</span><span>180</span></div><div class="track"><div class="fill" style="width:80%"></div></div></div>
+<div class="bar"><div class="bar-head"><span>18–25</span><span>95</span></div><div class="track"><div class="fill" style="width:42%"></div></div></div></div>
+<div class="card"><h3>Visitors by Visit Type</h3><div class="bar"><div class="bar-head"><span>First-time</span><span>~375</span></div><div class="track"><div class="fill" style="width:75%"></div></div></div><div class="bar"><div class="bar-head"><span>Repeat</span><span>~125</span></div><div class="track"><div class="fill" style="width:25%"></div></div></div></div>
+<div class="card"><h3>Satisfaction Category</h3><div class="pills"><span class="pill cyan">High — largest group</span><span class="pill">Medium</span><span class="pill pink">Low</span></div></div>
+<div class="card"><h3>Technology Used</h3><div class="pills"><span class="pill">AR</span><span class="pill gold">None</span><span class="pill cyan">Touchscreen</span><span class="pill pink">VR</span></div></div>
+</div>
+</section>
+
+<section id="engagement">
+<div class="section-title"><div><h2>Page 2 — Exhibit Engagement</h2><p>Compare categories, interaction and engagement levels</p></div></div>
+<div class="kpis">
+<div class="kpi"><div class="value">0.38</div><div class="label">High Engagement %</div></div>
+<div class="kpi"><div class="value">11.85</div><div class="label">Average Engagement</div></div>
+<div class="kpi"><div class="value">7.53</div><div class="label">Average Interaction Rate</div></div>
+<div class="kpi"><div class="value">5.43</div><div class="label">Average Satisfaction</div></div>
+</div>
+<div class="grid" style="margin-top:22px">
+<div class="card"><h3>Exhibit Categories</h3><div class="pills"><span class="pill">Art</span><span class="pill gold">Culture</span><span class="pill cyan">History</span><span class="pill pink">Science</span></div><p>Use category filters to compare visitor volume and performance.</p></div>
+<div class="card"><h3>Engagement Levels</h3><div class="bar"><div class="bar-head"><span>Medium</span><span>237</span></div><div class="track"><div class="fill" style="width:100%"></div></div></div><div class="bar"><div class="bar-head"><span>High</span><span>192</span></div><div class="track"><div class="fill" style="width:81%"></div></div></div><div class="bar"><div class="bar-head"><span>Low</span><span>71</span></div><div class="track"><div class="fill" style="width:30%"></div></div></div></div>
+<div class="card"><h3>Technology & Engagement</h3><p>AR, VR and touchscreen experiences can be compared with visitors who used no technology to understand patterns in engagement and interaction.</p></div>
+<div class="card"><h3>Satisfaction by Exhibit Category</h3><p>Culture, Art, History and Science can be compared using average satisfaction to identify stronger and weaker visitor experiences.</p></div>
+</div>
+</section>
+
+<section id="drillthrough">
+<div class="section-title"><div><h2>Page 3 — Visitor Drillthrough</h2><p>Detailed individual visitor experience</p></div></div>
+<div class="drill">
+<div class="profile"><h3>Visitor Profile</h3><div class="info"><span>Age</span><b>28</b></div><div class="info"><span>Age Group</span><b>26–35</b></div><div class="info"><span>Visit Type</span><b>Solo</b></div><div class="info"><span>Technology</span><b>Mobile App</b></div><div class="info"><span>Exhibit Category</span><b>Technology</b></div><div class="info"><span>Wait Time</span><b>8 min</b></div></div>
+<div class="experience"><h3>Exhibit Experience</h3><table><thead><tr><th>Category</th><th>Technology</th><th>Visit Duration</th><th>Engagement</th><th>Level</th></tr></thead><tbody><tr><td>Art</td><td>AR</td><td>376 min</td><td>135</td><td>High</td></tr><tr><td>Art</td><td>AR</td><td>150 min</td><td>23</td><td>Low</td></tr><tr><td>Art</td><td>None</td><td>468 min</td><td>171</td><td>High</td></tr><tr><td>Art</td><td>None</td><td>219 min</td><td>33</td><td>Low</td></tr></tbody></table><div style="margin-top:20px"><b>Engagement Score</b><div class="score">18 / 20</div><b>Engagement Level</b><div class="score">78%</div><b>Interaction Rate</b><div class="score">High</div></div></div>
+<div class="satisfaction"><h3>Visitor Satisfaction</h3><div class="info"><span>User Satisfaction</span><b class="score" style="font-size:28px">8.7 / 10</b></div><div class="info"><span>Category</span><b>Very Satisfied</b></div><div class="info"><span>Good Experience</span><b>Yes</b></div></div>
+</div>
+</section>
+
+
+<section id="team">
+<div class="section-title"><div><h2>Our Team</h2><p>Smart Museum – Visitor Experience & Engagement Analytics</p></div></div>
+<div class="team">
+<div class="person"><strong>👤 Vaishnavi Sutar</strong><span><b>Team Leader</b><br>Project coordination, overall planning, dashboard review and final project presentation.</span></div>
+<div class="person"><strong>👤 Trupti Jadhav</strong><span><b>Visitor Experience Analytics</b><br>Visitor experience, visit duration, satisfaction and repeat visitor analysis.</span></div>
+<div class="person"><strong>👤 Krutika Jagande</strong><span><b>Exhibit Engagement Analytics</b><br>Exhibit popularity, engagement levels, interaction frequency and category analysis.</span></div>
+<div class="person"><strong>👤 Aishwary Nikam</strong><span><b>Dashboard & Visualization</b><br>KPI cards, charts, filters, dashboard design and visitor drillthrough.</span></div>
+</div>
+</section>
+
+<div class="card" style="margin-top:22px;text-align:center">
+  <h3>🔗 Project Link</h3>
+  <p><b>Smart Museum – Visitor Experience & Engagement Analytics</b></p>
+  <a href="https://sahyadrirajebhosale17-cmyk.github.io/smart-museum/" target="_blank"
+     style="display:inline-block;padding:12px 22px;background:#5a27a8;color:white;text-decoration:none;border-radius:24px;font-weight:700">
+     Open Smart Museum Project
+  </a>
+</div>
+
+</section>
+
+<footer>
+<h2>Smart Museum — Visitor Experience & Engagement Analytics</h2>
+<p>Power BI project presentation website</p>
+<p><b>Student Project:</b> Smart Museum – Visitor Experience & Engagement Analytics</p><p><b>Team Leader:</b> Vaishnavi Sutar</p>
+</footer>
+</body>
+</html>
